@@ -48,6 +48,4 @@ Follow the on-screen instructions to navigate through the menus and perform desi
 - Fine amounts are calculated for late book returns.
 
 ## Author
-[ANUM KOUSAR]
-
-**Note:** Customize placeholders like [Your Name] with actual information relevant to your program.
+ANUM KOUSAR
